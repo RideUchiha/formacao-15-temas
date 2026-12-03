@@ -1,1 +1,3 @@
-Estou aprender Git.
+Estou dominar Git.
+
+Hoje no dia 5 estou aprender a retirar ficheiros da Staging Area.
