@@ -1,3 +1,4 @@
 Estou dominar Git.
 
 Hoje no dia 5 estou aprender a retirar ficheiros da Staging Area.
+commit de teste para aprender git revert.
