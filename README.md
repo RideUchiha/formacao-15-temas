@@ -1,24 +1,26 @@
-# Minha Formação
+# Formação em desenvolvimento Web e Cibersegurança
 
-Estou a estudar Desenvolvimento Web e Cibersegurança.
+## Sobre o projeto
 
-O meu objectivo é construir aplicações seguras e profissionais.
-Está ser muito dificio manter a rotina mais eu estou a esforçar,
-o dia 1 foi uma molesa vermos se hoje sará a mesma coisa.
+Este repositório contém os meus estudos, exercicios e projetos desenvolvidos durante a minha formação.
 
-## Dia 2
+## Objetivos
 
-Estou a aprender a controlar as versões dos meus projetos.
+-Aprender desenvolvimennto Web.
+-Dominar JavaScript e Node.js.
+-Trabalhar com base de dados MySQL.
+-Aprender fundamentos de cibersegurança.
 
-O dia 2 não foi assim tão facil mais consgui sair com 8,5/10.
+## Tecnologias
 
-## Dia 3
+-Git e GitHub
+-HTML5
+-CSS3
+-JavaScript
+-Node.js
+-MySQL.
 
-Estou a aprender a aligar um repositorio local com o remoto.
+## Autor
 
-o dia 3 foi molesa consegue fazer a ligação perfeitamente passando nos testes com 10/10.
-o conselho é nunca para mesmo que as coisas parecem dificeis.
-
-## Dia 4
-
-Estou a praticar branches no Git.
+Ricardo CM.
+Estudante de Desenvolvimento Web e Cibersegurança.
