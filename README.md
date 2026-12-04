@@ -6,21 +6,39 @@ Este repositório contém os meus estudos, exercicios e projetos desenvolvidos d
 
 ## Objetivos
 
--Aprender desenvolvimennto Web.
--Dominar JavaScript e Node.js.
--Trabalhar com base de dados MySQL.
--Aprender fundamentos de cibersegurança.
+- Aprender desenvolvimennto Web.
+- Dominar JavaScript e Node.js.
+- Trabalhar com base de dados MySQL.
+- Aprender fundamentos de cibersegurança.
 
 ## Tecnologias
 
--Git e GitHub
--HTML5
--CSS3
--JavaScript
--Node.js
--MySQL.
+- Git e GitHub
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- MySQL.
 
 ## Autor
 
-Ricardo CM.
+**Ricardo CM**.
 Estudante de Desenvolvimento Web e Cibersegurança.
+
+## O que estou a aprender
+
+**Desenvolvimento Web**
+
+- HTML
+- CSS
+- JavaScript
+
+**Cibersegurança**
+
+- Linux
+- Rede
+- Segurança Web
+
+## Meu objetivo
+
+Tornar-me um programdor com conhecimentos sólidos em desenvolvimento Web e segurança.
