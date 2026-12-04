@@ -42,3 +42,13 @@ Estudante de Desenvolvimento Web e Cibersegurança.
 ## Meu objetivo
 
 Tornar-me um programdor com conhecimentos sólidos em desenvolvimento Web e segurança.
+
+## Projeto 1
+
+*Projeto web em desenvolvimento*
+
+- HTML
+- CSS
+- Javacript
+
+**Desistir não é uma opção**
