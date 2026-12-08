@@ -1,0 +1,20 @@
+body{
+  background-color: black;
+}
+
+#principal{
+  color: #f5b82b;
+  text-align: center;
+}
+
+.destaque{
+  color: blue;
+  font-size: 18px;
+  background-color: yellow;
+}
+
+.subtitulo{
+  color: red;
+  font-size: 25px;
+}
+
